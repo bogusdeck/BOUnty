@@ -1,0 +1,2 @@
+https://atlas.snapnames.com/
+time="2026-08-01T00:13:11+05:30" level=warning msg="error reading config: Config file /Users/bogusdeck/.gau.toml not found, using default config"

@@ -1,0 +1,2 @@
+[php-eol:version] [http] [info] https://maintenance.snapnames.com ["5.3.3"]
+[php-detect] [http] [info] https://maintenance.snapnames.com ["5.3.3"]

@@ -1,0 +1,2 @@
+[aspnet-version-detect] [http] [info] https://atlas.snapnames.com ["4.0.30319"]
+[microsoft-iis-version] [http] [info] https://atlas.snapnames.com ["Microsoft-IIS/10.0"]
